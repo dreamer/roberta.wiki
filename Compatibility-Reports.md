@@ -31,5 +31,4 @@
 | [571060](https://store.steampowered.com/app/571060/) | Zork Nemesis: The Forbidden Lands |
 | [674150](https://store.steampowered.com/app/674150/) | Simon the Sorcerer 1 |
 | [678760](https://store.steampowered.com/app/678760/) | Simon the Sorcerer 2 |
-| [765890](https://store.steampowered.com/app/765890/) | Leisure Suit Larry 7 |
 | [765910](https://store.steampowered.com/app/765910/) | Leisure Suit Larry 6 |
