@@ -1,5 +1,6 @@
 | AppId | Name | Rating | Version | Comments, problems |
 |---    |---   |---     |---      |---                 |
+| [57640](https://store.steampowered.com/app/57640/) | Broken Sword: The Shadow of the Templars | Platinum | 2.0.0 | Arch Linux -- MicrosoftTakeover
 | [308000](https://store.steampowered.com/app/308000/) | Gold Rush! Classic | Platinum | 2.0.0 | Arch Linux -- MicrosoftTakeover
 | [495700](https://store.steampowered.com/app/495700/) | Gabriel Knight: Sins of the Fathers | Bronze | 2.0.0 | Missing voices. ScummVM complains of missing or corrupt files. -- MicrosoftTakeover
 | [496760](https://store.steampowered.com/app/496760/) | Gabriel Knight 2: The Beast Within | Platinum | 2.0.0 | Arch Linux -- MicrosoftTakeover
